@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+chromadb
+pymupdf
+python-dotenv
+# You can uncomment the line below based on which API you choose to use (Groq or Gemini are good free options)
+langchain-groq
+# langchain-google-genai
